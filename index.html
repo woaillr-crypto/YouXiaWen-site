@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>飞书伙伴 · FeishuPartner</title>
+  <link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="./"><img width="42" height="42" src="mark.svg" alt="">飞书伙伴 <span>FeishuPartner</span></a><nav><a href="#privacy">隐私说明</a><a href="#versions">获取应用</a></nav></header>
+  <main>
+    <section class="hero">
+      <div class="intro"><h1>消息有回应，<br>约定有下文。</h1>
+        <p>把飞书里的私聊和群聊提及整理成回复草稿。你确认后再发送，答应过的事也会留下提醒。</p>
+        <a class="primary" href="#versions">查看桌面版 <span>↓</span></a>
+      </div>
+      <div class="demo">
+        <div class="sample"><div class="top"><i></i>工作坊小组 <small>模拟会话</small></div>
+          <div class="question">明天布展前，能把海报终稿发我吗？</div>
+          <div class="answer"><strong><img width="22" height="22" src="mark.svg" alt="">飞书伙伴 · <span id="stage">建议回复</span></strong>
+            <p id="reply" aria-live="polite">没问题，我今晚 8 点前发你终稿。</p>
+            <button id="try" type="button">模拟确认发送</button>
+          </div>
+        </div>
+        <p class="caption">试试上面的按钮，演示不会发送任何消息。</p>
+      </div>
+    </section>
+    <section id="versions" class="row"><h2>获取桌面版</h2><div><p id="release" role="status">正在查询发布状态…</p><div class="links"><a id="mac" hidden>macOS · Apple 芯片</a><a id="win" hidden>Windows · x64</a><a data-path="releases">版本记录 ↗</a></div></div></section>
+    <section id="privacy" class="row"><h2>数据去哪里？</h2><div>
+      <details open><summary>桌面应用会读取什么？</summary><p>授权后，应用通过本机飞书命令行工具读取相关消息。摘要、记忆、待办等数据保存在本机。请只连接有权处理的账号，谨慎选择知识库来源。</p></details>
+      <details><summary>模型会收到我的消息吗？</summary><p>会。启用相关功能后，消息、附件、检索到的资料和上下文可能发往你选用的模型服务。请先核对服务商的数据处理条款和账号权限。</p></details>
+      <details><summary>网站会收集使用记录吗？</summary><p>本站不接收聊天内容、设备用量或客户端日志。网页与版本查询由 GitHub 提供，访问会产生常规网络请求。演示只在浏览器中运行。</p></details>
+    </div></section>
+  </main>
+  <footer>飞书伙伴是独立开发的第三方应用，与飞书官方无隶属关系。<a href="admin.html">版本管理</a></footer>
+</body></html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>版本管理 · FeishuPartner</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head><body>
+  <header><a class="brand" href="./"><img width="42" height="42" src="mark.svg" alt="">飞书伙伴 <span>FeishuPartner</span></a><a href="./">返回官网</a></header>
+  <main class="admin"><h1>版本管理</h1><p>公开版本信息可直接查看。发布、编辑与撤回均由 GitHub 验证维护者权限。</p>
+    <section class="row"><h2>当前版本</h2><div><p id="release" role="status">查询中…</p><div class="links"><a id="mac" hidden>macOS · Apple 芯片</a><a id="win" hidden>Windows · x64</a><a data-path="releases">管理发行记录 ↗</a></div></div></section>
+    <section class="row"><h2>发布更新</h2><div><label for="version">版本号</label> <input id="version" placeholder="1.0.0" maxlength="24" autocomplete="off" inputmode="decimal"><p id="files" aria-live="polite">输入三段式版本号，核对安装包文件名。</p>
+      <label><input type="checkbox" id="includeMac" checked> macOS</label> <label><input type="checkbox" id="includeWin"> Windows</label>
+      <p>请先核验分发权限、签名和安装包内容。上传并发布正式版本，确认下载可用后，再把生成的配置粘贴到 GitHub 并提交。不要填写草稿或预发布版本。</p>
+      <div id="publish" hidden><div class="links"><a id="create">1. 创建 GitHub Release ↗</a><button id="copy" type="button">2. 复制版本配置</button><a data-path="edit/main/latest.json">3. 更新官网配置 ↗</a></div><pre id="manifest"></pre></div>
+      <p>若要下架，请先将版本配置改为 <code>{"version":null}</code>，再撤回对应发行版。</p>
+    </div></section>
+  </main></body></html>
