@@ -1,8 +1,8 @@
 'use strict'
 const byId = id => document.getElementById(id)
-const repo = 'https://github.com/woaillr-crypto/FeishuPartner-site'
+const repo = 'https://github.com/woaillr-crypto/YouXiaWen-site'
 const valid = version => typeof version === 'string' && /^\d{1,6}\.\d{1,6}\.\d{1,6}$/.test(version)
-const names = version => ({ mac: `FeishuPartner-${version}-arm64.dmg`, win: `FeishuPartner-${version}-x64.exe` })
+const names = version => ({ mac: `YouXiaWen-${version}-arm64.dmg`, win: `YouXiaWen-${version}-x64.exe` })
 document.querySelectorAll('[data-path]').forEach(link => { link.href = `${repo}/${link.dataset.path}` })
 
 async function showRelease() {
@@ -22,7 +22,7 @@ async function showRelease() {
         byId(platform).hidden = false
       }
     }
-    byId('release').textContent = `FeishuPartner ${data.version}`
+    byId('release').textContent = `YouXiaWen ${data.version}`
   } catch {
     byId('release').textContent = '暂时无法读取版本信息，请查看发行记录。'
   }
@@ -48,7 +48,7 @@ function updateManifest() {
   const files = names(version)
   const root = `${repo}/releases/download/v${version}`
   byId('files').textContent = [mac && files.mac, win && files.win].filter(Boolean).join(' · ')
-  byId('create').href = `${repo}/releases/new?tag=v${version}&title=FeishuPartner%20${version}`
+  byId('create').href = `${repo}/releases/new?tag=v${version}&title=YouXiaWen%20${version}`
   byId('manifest').textContent = JSON.stringify({ version, downloadUrl: mac ? `${root}/${files.mac}` : undefined,
     downloadUrlWin: win ? `${root}/${files.win}` : undefined }, null, 2)
   byId('copy').textContent = '2. 复制版本配置'
